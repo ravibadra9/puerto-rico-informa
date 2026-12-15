@@ -1,0 +1,267 @@
+[
+ {
+  "name": "0-intro",
+  "story": null,
+  "frames": 1031,
+  "shots": [
+   {
+    "type": "card",
+    "kind": "intro",
+    "frames": 285
+   },
+   {
+    "type": "clip",
+    "file": "clips/00.mp4",
+    "frames": 126
+   },
+   {
+    "type": "clip",
+    "file": "clips/01.mp4",
+    "frames": 138
+   },
+   {
+    "type": "clip",
+    "file": "clips/02.mp4",
+    "frames": 69
+   },
+   {
+    "type": "clip",
+    "file": "clips/03.mp4",
+    "frames": 99
+   },
+   {
+    "type": "clip",
+    "file": "clips/04.mp4",
+    "frames": 90
+   },
+   {
+    "type": "clip",
+    "file": "clips/05.mp4",
+    "frames": 224
+   }
+  ]
+ },
+ {
+  "name": "1-bayamon",
+  "story": "bayamon",
+  "frames": 2109,
+  "shots": [
+   {
+    "type": "clip",
+    "file": "clips/06.mp4",
+    "frames": 150
+   },
+   {
+    "type": "clip",
+    "file": "clips/07.mp4",
+    "frames": 135
+   },
+   {
+    "type": "clip",
+    "file": "clips/08.mp4",
+    "frames": 150
+   },
+   {
+    "type": "clip",
+    "file": "clips/09.mp4",
+    "frames": 135
+   },
+   {
+    "type": "clip",
+    "file": "clips/10.mp4",
+    "frames": 150
+   },
+   {
+    "type": "card",
+    "kind": "bayamon",
+    "frames": 510
+   },
+   {
+    "type": "clip",
+    "file": "clips/11.mp4",
+    "frames": 108
+   },
+   {
+    "type": "clip",
+    "file": "clips/12.mp4",
+    "frames": 150
+   },
+   {
+    "type": "clip",
+    "file": "clips/13.mp4",
+    "frames": 105
+   },
+   {
+    "type": "clip",
+    "file": "clips/14.mp4",
+    "frames": 159
+   },
+   {
+    "type": "clip",
+    "file": "clips/15.mp4",
+    "frames": 120
+   },
+   {
+    "type": "clip",
+    "file": "clips/16.mp4",
+    "frames": 126
+   },
+   {
+    "type": "clip",
+    "file": "clips/17.mp4",
+    "frames": 111
+   }
+  ]
+ },
+ {
+  "name": "2-dorado",
+  "story": "dorado",
+  "frames": 1700,
+  "shots": [
+   {
+    "type": "clip",
+    "file": "clips/18.mp4",
+    "frames": 150
+   },
+   {
+    "type": "clip",
+    "file": "clips/19.mp4",
+    "frames": 69
+   },
+   {
+    "type": "clip",
+    "file": "clips/20.mp4",
+    "frames": 144
+   },
+   {
+    "type": "clip",
+    "file": "clips/21.mp4",
+    "frames": 72
+   },
+   {
+    "type": "clip",
+    "file": "clips/22.mp4",
+    "frames": 129
+   },
+   {
+    "type": "clip",
+    "file": "clips/23.mp4",
+    "frames": 150
+   },
+   {
+    "type": "card",
+    "kind": "dorado",
+    "frames": 480
+   },
+   {
+    "type": "clip",
+    "file": "clips/24.mp4",
+    "frames": 129
+   },
+   {
+    "type": "clip",
+    "file": "clips/25.mp4",
+    "frames": 129
+   },
+   {
+    "type": "clip",
+    "file": "clips/26.mp4",
+    "frames": 150
+   },
+   {
+    "type": "clip",
+    "file": "clips/27.mp4",
+    "frames": 98
+   }
+  ]
+ },
+ {
+  "name": "3-carolina",
+  "story": "carolina",
+  "frames": 1780,
+  "shots": [
+   {
+    "type": "clip",
+    "file": "clips/28.mp4",
+    "frames": 69
+   },
+   {
+    "type": "clip",
+    "file": "clips/29.mp4",
+    "frames": 108
+   },
+   {
+    "type": "clip",
+    "file": "clips/30.mp4",
+    "frames": 93
+   },
+   {
+    "type": "clip",
+    "file": "clips/31.mp4",
+    "frames": 162
+   },
+   {
+    "type": "clip",
+    "file": "clips/32.mp4",
+    "frames": 36
+   },
+   {
+    "type": "clip",
+    "file": "clips/33.mp4",
+    "frames": 162
+   },
+   {
+    "type": "clip",
+    "file": "clips/34.mp4",
+    "frames": 90
+   },
+   {
+    "type": "card",
+    "kind": "carolina",
+    "frames": 450
+   },
+   {
+    "type": "clip",
+    "file": "clips/35.mp4",
+    "frames": 48
+   },
+   {
+    "type": "clip",
+    "file": "clips/36.mp4",
+    "frames": 162
+   },
+   {
+    "type": "clip",
+    "file": "clips/37.mp4",
+    "frames": 144
+   },
+   {
+    "type": "clip",
+    "file": "clips/38.mp4",
+    "frames": 42
+   },
+   {
+    "type": "clip",
+    "file": "clips/39.mp4",
+    "frames": 214
+   }
+  ]
+ },
+ {
+  "name": "4-outro",
+  "story": null,
+  "frames": 461,
+  "shots": [
+   {
+    "type": "clip",
+    "file": "clips/40.mp4",
+    "frames": 69
+   },
+   {
+    "type": "card",
+    "kind": "outro",
+    "frames": 392
+   }
+  ]
+ }
+]

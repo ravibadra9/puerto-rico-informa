@@ -1,0 +1,15 @@
+node_modules/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+.state/
+*.mp4
+*.mp3
+*.wav
+*.jpg
+*.png
+out/
+public/
+footage/
